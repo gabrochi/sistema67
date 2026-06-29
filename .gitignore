@@ -1,0 +1,14 @@
+# Credenciais — nunca subir
+config/database.php
+
+# Arquivos de zona do Windows
+*Zone.Identifier*
+*#Uf03a*
+
+# Uploads de usuários
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Logs
+*.log
+EOF
